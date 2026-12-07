@@ -1,0 +1,27 @@
+<h1>Contacto</h1>
+
+<form action="/contacto" method="POST">
+    <div>
+        <label>Nombre:</label>
+        <input type="text" name="nombre" required>
+    </div>
+
+    <div>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+    </div>
+
+    <div>
+        <label>Asunto:</label>
+        <input type="text" name="asunto" required>
+    </div>
+
+    <div>
+        <label>Mensaje:</label>
+        <textarea name="mensaje" required></textarea>
+    </div>
+
+    <button type="submit">Enviar</button>
+</form>{{#if message}}
+    <p>{{message}}</p>
+{{/if}}
